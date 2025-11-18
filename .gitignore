@@ -1,0 +1,41 @@
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+*.egg/
+*.egg-info/
+build/
+dist/
+
+# Logs
+logs/
+tf_dir/logs/
+*.log
+
+# Data files (if needed)
+*.csv
+*.jsonl
+*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
